@@ -1,3 +1,5 @@
+using System;
+
 namespace MaintenanceManagement.Models;
 
 public class MaintenanceLog
