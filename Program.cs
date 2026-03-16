@@ -1,8 +1,8 @@
 ﻿using Avalonia;
 using System;
-using MaintenanceManagement.Data;
+using HouseCare.Data;
 
-namespace MaintenanceManagement;
+namespace HouseCare;
 
 sealed class Program
 {

@@ -1,4 +1,4 @@
-namespace MaintenanceManagement.Models;
+namespace HouseCare.Models;
 
 public class MaintenanceCategory
 {

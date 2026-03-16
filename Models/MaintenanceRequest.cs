@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace MaintenanceManagement.Models;
+namespace HouseCare.Models;
 
 public enum Priority
 {

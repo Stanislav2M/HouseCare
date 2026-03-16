@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using MaintenanceManagement.Models;
+using HouseCare.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace MaintenanceManagement.Data;
+namespace HouseCare.Data;
 
 public static class DatabaseSeeder
 {

@@ -1,12 +1,12 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MaintenanceManagement.Data;
-using MaintenanceManagement.Models;
+using HouseCare.Data;
+using HouseCare.Models;
 using Microsoft.EntityFrameworkCore;
 using System.Collections.ObjectModel;
 using System.Linq;
 
-namespace MaintenanceManagement.ViewModels;
+namespace HouseCare.ViewModels;
 
 public partial class ManagerDashboardViewModel : ViewModelBase
 {

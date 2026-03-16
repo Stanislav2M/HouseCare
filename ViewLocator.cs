@@ -2,9 +2,9 @@ using System;
 using System.Diagnostics.CodeAnalysis;
 using Avalonia.Controls;
 using Avalonia.Controls.Templates;
-using MaintenanceManagement.ViewModels;
+using HouseCare.ViewModels;
 
-namespace MaintenanceManagement;
+namespace HouseCare;
 
 /// <summary>
 /// Given a view model, returns the corresponding view if possible.

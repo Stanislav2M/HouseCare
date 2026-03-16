@@ -1,6 +1,6 @@
 using System;
 
-namespace MaintenanceManagement.Models;
+namespace HouseCare.Models;
 
 public class MaintenanceLog
 {

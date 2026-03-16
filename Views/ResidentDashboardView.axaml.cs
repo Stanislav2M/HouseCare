@@ -1,6 +1,6 @@
 using Avalonia.Controls;
 
-namespace MaintenanceManagement.Views;
+namespace HouseCare.Views;
 
 public partial class ResidentDashboardView : UserControl
 {

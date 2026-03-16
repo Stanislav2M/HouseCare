@@ -4,10 +4,10 @@ using Avalonia.Data.Core;
 using Avalonia.Data.Core.Plugins;
 using System.Linq;
 using Avalonia.Markup.Xaml;
-using MaintenanceManagement.ViewModels;
-using MaintenanceManagement.Views;
+using HouseCare.ViewModels;
+using HouseCare.Views;
 
-namespace MaintenanceManagement;
+namespace HouseCare;
 
 public partial class App : Application
 {

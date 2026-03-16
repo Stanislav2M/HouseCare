@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace MaintenanceManagement.ViewModels;
+namespace HouseCare.ViewModels;
 
 public abstract class ViewModelBase : ObservableObject
 {

@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using MaintenanceManagement.Models;
+using HouseCare.Models;
 
-namespace MaintenanceManagement.Data;
+namespace HouseCare.Data;
 
 public class AppDbContext : DbContext
 {

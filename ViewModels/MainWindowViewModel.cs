@@ -1,4 +1,4 @@
-﻿namespace MaintenanceManagement.ViewModels;
+﻿namespace HouseCare.ViewModels;
 
 public partial class MainWindowViewModel : ViewModelBase
 {

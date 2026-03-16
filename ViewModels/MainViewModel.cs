@@ -1,7 +1,7 @@
 using CommunityToolkit.Mvvm.ComponentModel;
-using MaintenanceManagement.Models;
+using HouseCare.Models;
 
-namespace MaintenanceManagement.ViewModels;
+namespace HouseCare.ViewModels;
 
 public partial class MainViewModel : ViewModelBase
 {

@@ -1,4 +1,4 @@
-# Maintenance Management System
+# HouseCare System
 
 Система управління заявками на обслуговування житла, побудована з використанням .NET, Avalonia UI та SQLite.
 
@@ -98,7 +98,7 @@ dotnet run
 # Створіть новий репозиторій на GitHub (без ініціалізації)
 
 # Додайте віддалений репозиторій
-git remote add origin https://github.com/ваш-юзернейм/maintenance-management.git
+git remote add origin https://github.com/ваш-юзернейм/housecare.git
 
 # Відправте код
 git push -u origin main
@@ -107,7 +107,7 @@ git push -u origin main
 ## Структура проєкту
 
 ```
-MaintenanceManagement/
+HouseCare/
 ├── Data/
 │   ├── AppDbContext.cs
 │   └── DatabaseSeeder.cs

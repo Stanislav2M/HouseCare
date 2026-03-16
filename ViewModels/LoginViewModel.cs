@@ -1,9 +1,9 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MaintenanceManagement.Data;
+using HouseCare.Data;
 using System.Linq;
 
-namespace MaintenanceManagement.ViewModels;
+namespace HouseCare.ViewModels;
 
 public partial class LoginViewModel : ViewModelBase
 {
